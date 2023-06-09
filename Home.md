@@ -1,1 +1,1 @@
-Welcome to the azs wiki!
+![image](https://github.com/blik77/azs/assets/102963077/108b504f-ff4a-47d9-83a8-77c992fcf382)
